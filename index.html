@@ -61,6 +61,7 @@ footer{background:var(--g9);color:#9ab2c2;font-size:13px;padding:40px 0}footer b
 .bar{display:grid;grid-template-columns:1fr 1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:20;background:var(--g9);color:#fff;border-top:1px solid #ffffff22}.bar a{text-align:center;padding:15px 4px;font-weight:700;font-size:13.5px}.bar a+a{border-left:1px solid #ffffff22}.bar .p{background:var(--amber2);color:var(--g9)}body{padding-bottom:54px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{opacity:1;transform:none;transition:none}}
 .gal{grid-template-columns:1fr}.gal .ph{height:480px}@media(max-width:860px){.gal .ph{height:260px}}
+.result{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px;padding-top:18px;border-top:1px solid var(--line)}.result[hidden]{display:none}.result p{flex-basis:100%;font-weight:700}.result .btn.line{color:var(--g8)}
 </style>
 </head>
 <body>
@@ -80,8 +81,8 @@ footer{background:var(--g9);color:#9ab2c2;font-size:13px;padding:40px 0}footer b
 <div class="vis"><figure class="ph arch"><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QCHY3eFwLD5HuAgL1GwXtxz9AYX9fw-nnkOYn687mY-6HCQkU9x4pjXMxEJgYtMdgyB9f6TkanIyPRI0Fqeiqq_Ih-acXYs-450Y6ZJsc0HDoNKkEuYPcnuPR6Dv60JDgiItHqy-qJ1JwS=s1200-w1200-h900-rw" alt="Mahamaya Medical Store, Sarnath" referrerpolicy="no-referrer"  onerror="this.parentNode.classList.add('miss');this.remove()"></figure><div class="float"><b>Open all 7 days</b>Sunday till 3 PM</div></div>
 </div></section>
 <div class="w find" id="find"><form class="box" id="form"><h2>Looking for a medicine?</h2>
-<div class="row"><input id="q" required aria-label="Medicine name and strength" placeholder="Medicine name and strength, e.g. Paracetamol 500"><button class="btn">Ask on WhatsApp</button></div>
-<div class="chips">Examples:<button type="button">Paracetamol 500</button><button type="button">ORS</button><button type="button">Baby diapers</button><span>Availability is confirmed by the store.</span></div></form></div>
+<div class="row"><input id="q" required aria-label="Medicine name and strength" placeholder="Medicine name and strength, e.g. Paracetamol 500"><button class="btn">Check availability</button></div>
+<div class="chips">Examples:<button type="button">Paracetamol 500</button><button type="button">ORS</button><button type="button">Baby diapers</button><span>Availability is confirmed by the store.</span></div><div id="result" class="result" hidden aria-live="polite"></div></form></div>
 <section class="s" id="services"><div class="w"><div class="head reveal"><h2>One stop for your family's health needs</h2><p>From daily medicines to things for the little one.</p></div><div class="grid"><article class="card reveal"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3h4v7h7v4h-7v7h-4v-7H3v-4h7z"/></svg></span><h3>Medicines</h3><p>Bring your prescription and our staff will help you with your medicines.</p></article><article class="card reveal"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19C5 9 12 4 20 4c0 9-5 15-15 15zM5 19l8-8"/></svg></span><h3>Ayurvedic products</h3><p>Ayurvedic medicines are stocked alongside regular pharmacy items.</p></article><article class="card reveal"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v3M14 3v3M8 6h8v13a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2zM8 11h4M8 15h4"/></svg></span><h3>Baby food &amp; milk</h3><p>Baby milk, baby food and other infant essentials.</p></article><article class="card reveal"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M5 21c0-5 3-8 7-8s7 3 7 8"/></svg></span><h3>Diapers &amp; baby care</h3><p>Diapers and everyday baby care products.</p></article><article class="card reveal"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3s7 7 7 12a7 7 0 0 1-14 0c0-5 7-12 7-12zM9 15a3 3 0 0 0 3 3"/></svg></span><h3>Blood test service</h3><p>Call to ask which tests are available and when to come.</p></article><article class="card reveal"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 10h18M7 15h4"/></svg></span><h3>Easy payments</h3><p>Google Pay and NFC mobile payments are accepted.</p></article></div></div></section>
 <section class="s cream" id="store"><div class="w"><div class="head reveal"><h2>Why neighbours choose us</h2></div><div class="grid"><article class="card reveal"><h3>Guidance from staff</h3><p>Ask us how to take what your doctor has prescribed.</p></article><article class="card reveal"><h3>Fair prices</h3><p>Ask at the counter about discounts on your purchase.</p></article><article class="card reveal"><h3>Close to home</h3><p>Find us on Rishpattan Road, Mavaiya, Sarnath.</p></article></div><div class="gal reveal" style="margin-top:28px"><figure class="ph "><img src="https://lh3.googleusercontent.com/gps-cs-s/ANWiy9SqlS6cyJKe-cGBh_etUkI1Z7DzvgEesgYzFzgZMiTOFQ_SaZyb_2gZ8AzrN094tcWYBLXRNQq9kvuQC3e_WZJAoY32vreZQHWu4bSD8-Kxs6nKVDxx7VVC4JGkICAX1HOr_NjUtAxmP_Ym=s1200-w1200-h900-rw" alt="Another view of Mahamaya Medical Store" referrerpolicy="no-referrer" loading="lazy" onerror="this.parentNode.classList.add('miss');this.remove()"></figure></div></div></section>
 <section class="s dark"><div class="w"><div class="head reveal"><h2>Order without the guesswork</h2><p>Check before you travel.</p></div><div class="steps">
@@ -98,4 +99,23 @@ footer{background:var(--g9);color:#9ab2c2;font-size:13px;padding:40px 0}footer b
 <footer><div class="w"><b>Mahamaya Medical Store</b><p>15/117, Rishpattan Road, Mavaiya, Sarnath, Varanasi 221007</p><p>Information on this site is general and is not medical advice. Please consult a qualified doctor before taking any medicine.</p><p>Demo website preview, pending approval by the store.</p></div></footer>
 <div class="bar"><a href="tel:+919984119502">Call</a><a class="p" href="https://wa.me/919984119502?text=Hello%20Mahamaya%20Medical%20Store%2C%20I%20have%20an%20enquiry.">WhatsApp</a><a href="https://maps.google.com/maps?cid=11501643559932553292">Directions</a></div>
 <script>
-document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();var v=document.getElementById('q').value.trim();if(v)window.open('https://wa.me/919984119502?text=Hello%20Mahamaya%20Medical%20Store%2C%20I%20have%20an%20enquiry.
+(function(){
+var f=document.getElementById('form'),q=document.getElementById('q'),out=document.getElementById('result');
+function show(){
+ var v=q.value.trim();if(!v){q.focus();return}
+ var url='https://wa.me/919984119502?text='+encodeURIComponent('Hello Mahamaya Medical Store, I am looking for: '+v+'. Please confirm availability and price.');
+ out.innerHTML='';var t=document.createElement('p');t.textContent='Ask the store about "'+v+'"';
+ var a=document.createElement('a');a.className='btn';a.href=url;a.target='_blank';a.rel='noopener';a.textContent='Send on WhatsApp';
+ var c=document.createElement('a');c.className='btn line';c.href='tel:+919984119502';c.textContent='Call to check';
+ out.append(t,a,c);out.hidden=false;
+}
+f.addEventListener('submit',function(e){e.preventDefault();show()});
+document.querySelectorAll('.chips button').forEach(function(b){b.type='button';b.addEventListener('click',function(){q.value=b.textContent;show()})});
+var n=new Date(Date.now()+19800000),m=n.getUTCHours()*60+n.getUTCMinutes(),sun=n.getUTCDay()===0,close=sun?900:1290,on=m>=540&&m<close;
+document.getElementById('dot').className='dot'+(on?' on':'');
+document.getElementById('status').textContent=on?'Open now · till '+(sun?'3 PM':'9:30 PM'):'Closed now · opens 9 AM';
+if('IntersectionObserver' in window){document.documentElement.classList.add('js');var o=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');o.unobserve(x.target)}})});document.querySelectorAll('.reveal').forEach(function(el){o.observe(el)})}
+})();
+</script>
+</body>
+</html>
